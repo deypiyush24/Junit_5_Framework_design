@@ -1,0 +1,3 @@
+09:39:20.404 [ApplicationImpl pooled thread 214] INFO  c.b.s.l.BrowserStackRunExtension - junit
+09:39:20.404 [ApplicationImpl pooled thread 214] INFO  com.browserstack.sdk.utils.Helpers - null
+09:39:20.405 [ApplicationImpl pooled thread 214] INFO  c.b.s.l.BrowserStackRunExtension - Agent path: null

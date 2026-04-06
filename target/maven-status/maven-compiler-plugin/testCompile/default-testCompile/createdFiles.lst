@@ -1,0 +1,3 @@
+steps/LoginSteps.class
+steps/Hooks.class
+runners/JunitRunner.class
